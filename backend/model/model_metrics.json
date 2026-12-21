@@ -1,0 +1,204 @@
+{
+  "model_name": "Random Forest Regression",
+  "n_estimators": 200,
+  "dataset_rows": 5000,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "dataset_type": "Synthetic Demonstration Data (5,000 rows \u2014 educational use only, not actual market prices)",
+  "is_synthetic_data": true,
+  "trained_at": "2026-12-21T05:40:51.261733+00:00",
+  "metrics": {
+    "r2_score": 0.9823,
+    "r2_percent": 98.23,
+    "mae": 1331297.0,
+    "rmse": 2291903.0,
+    "mape_percent": 6.37
+  },
+  "feature_importances": [
+    {
+      "feature": "area_sqft",
+      "label": "Property Area",
+      "importance": 58.39
+    },
+    {
+      "feature": "city",
+      "label": "City / Location",
+      "importance": 38.59
+    },
+    {
+      "feature": "property_type",
+      "label": "Property Type",
+      "importance": 1.53
+    },
+    {
+      "feature": "property_age",
+      "label": "Property Age",
+      "importance": 0.95
+    },
+    {
+      "feature": "parking",
+      "label": "Parking",
+      "importance": 0.23
+    },
+    {
+      "feature": "bedrooms",
+      "label": "Bedrooms (BHK)",
+      "importance": 0.23
+    },
+    {
+      "feature": "bathrooms",
+      "label": "Bathrooms",
+      "importance": 0.08
+    }
+  ],
+  "options": {
+    "cities": [
+      "Mumbai",
+      "Delhi",
+      "Bengaluru",
+      "Pune",
+      "Hyderabad",
+      "Chennai",
+      "Kolkata",
+      "Ahmedabad",
+      "Surat",
+      "Jaipur"
+    ],
+    "property_types": [
+      "Apartment",
+      "Villa",
+      "Independent House",
+      "Penthouse",
+      "Studio"
+    ],
+    "parking": [
+      "Yes",
+      "No",
+      "None"
+    ]
+  },
+  "city_stats": [
+    {
+      "city": "Mumbai",
+      "avg_price": 44065978.0,
+      "avg_price_per_sqft": 24272.0,
+      "median_price": 38620000.0,
+      "min_price": 6230000.0,
+      "max_price": 152860000.0,
+      "sample_count": 639
+    },
+    {
+      "city": "Delhi",
+      "avg_price": 27802164.0,
+      "avg_price_per_sqft": 14986.0,
+      "median_price": 23165000.0,
+      "min_price": 3700000.0,
+      "max_price": 98550000.0,
+      "sample_count": 596
+    },
+    {
+      "city": "Bengaluru",
+      "avg_price": 23599840.0,
+      "avg_price_per_sqft": 12191.0,
+      "median_price": 19470000.0,
+      "min_price": 3100000.0,
+      "max_price": 74290000.0,
+      "sample_count": 624
+    },
+    {
+      "city": "Pune",
+      "avg_price": 19624017.0,
+      "avg_price_per_sqft": 10290.0,
+      "median_price": 16170000.0,
+      "min_price": 2730000.0,
+      "max_price": 61990000.0,
+      "sample_count": 483
+    },
+    {
+      "city": "Hyderabad",
+      "avg_price": 17198035.0,
+      "avg_price_per_sqft": 9627.0,
+      "median_price": 13090000.0,
+      "min_price": 2620000.0,
+      "max_price": 68550000.0,
+      "sample_count": 509
+    },
+    {
+      "city": "Chennai",
+      "avg_price": 17433791.0,
+      "avg_price_per_sqft": 9338.0,
+      "median_price": 14040000.0,
+      "min_price": 2710000.0,
+      "max_price": 54300000.0,
+      "sample_count": 459
+    },
+    {
+      "city": "Kolkata",
+      "avg_price": 14994098.0,
+      "avg_price_per_sqft": 7878.0,
+      "median_price": 12380000.0,
+      "min_price": 2160000.0,
+      "max_price": 47300000.0,
+      "sample_count": 449
+    },
+    {
+      "city": "Ahmedabad",
+      "avg_price": 13879958.0,
+      "avg_price_per_sqft": 7499.0,
+      "median_price": 11565000.0,
+      "min_price": 1960000.0,
+      "max_price": 45540000.0,
+      "sample_count": 474
+    },
+    {
+      "city": "Surat",
+      "avg_price": 12984253.0,
+      "avg_price_per_sqft": 6645.0,
+      "median_price": 10700000.0,
+      "min_price": 1710000.0,
+      "max_price": 39310000.0,
+      "sample_count": 395
+    },
+    {
+      "city": "Jaipur",
+      "avg_price": 11739328.0,
+      "avg_price_per_sqft": 6166.0,
+      "median_price": 9805000.0,
+      "min_price": 1690000.0,
+      "max_price": 36920000.0,
+      "sample_count": 372
+    }
+  ],
+  "property_type_stats": [
+    {
+      "property_type": "Villa",
+      "avg_price": 41620832.0,
+      "avg_price_per_sqft": 12302.0,
+      "sample_count": 673
+    },
+    {
+      "property_type": "Penthouse",
+      "avg_price": 40276828.0,
+      "avg_price_per_sqft": 13992.0,
+      "sample_count": 413
+    },
+    {
+      "property_type": "Independent House",
+      "avg_price": 25026509.0,
+      "avg_price_per_sqft": 11444.0,
+      "sample_count": 1037
+    },
+    {
+      "property_type": "Apartment",
+      "avg_price": 15087511.0,
+      "avg_price_per_sqft": 11404.0,
+      "sample_count": 2326
+    },
+    {
+      "property_type": "Studio",
+      "avg_price": 5090617.0,
+      "avg_price_per_sqft": 10461.0,
+      "sample_count": 551
+    }
+  ]
+}
